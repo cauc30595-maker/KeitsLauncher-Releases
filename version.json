@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "min_version": "1.0.0",
+  "version": "1.0.1",
+  "min_version": "1.0.1",
   "force_update": false,
   "download_url": "https://github.com/cauc30595-maker/KeitsLauncher-Releases/releases/download/v1.0.0/KeitsLauncher.exe",
-  "sha256": "f82629d3a579df7c9fcea4a4d021c2b9ce85fa47c4374f53c412566f74eb9cdc",
+  "sha256": "0216ea0c37a954082eebb7b4cc636d88d3754ac58980b4473f267798461d5b37",
   "changelog": "Bản đầu tiên của Keit'sLauncher"
 }
